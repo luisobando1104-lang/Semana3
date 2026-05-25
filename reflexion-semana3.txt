@@ -1,0 +1,12 @@
+Es importante que los proyectos de software mantengan un registro de
+cambios porque permite tener control sobre todas las modificaciones 
+realizadas durante el desarrollo. Herramientas como Git ayudan a 
+organizar el trabajo y evitar la pérdida de información importante.
+Además, facilitan el trabajo en equipo, ya que varios desarrolladores
+pueden colaborar en un mismo proyecto de manera ordenada. También 
+permiten regresar a versiones anteriores si ocurre algún error.
+Git mejora la seguridad y la trazabilidad del proyecto porque cada 
+cambio queda registrado. Otra ventaja es que ayuda a identificar 
+quién realizó cada modificación y en qué momento. Gracias a estas 
+herramientas, el desarrollo de software es más eficiente y profesional.
+Por eso Git es una herramienta fundamental para cualquier programador.
